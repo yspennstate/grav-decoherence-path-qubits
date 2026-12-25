@@ -1,0 +1,603 @@
+{
+  "arxiv_count": 24,
+  "refs": {
+    "BMV17": {
+      "id": "1707.06050v1",
+      "title": "A Spin Entanglement Witness for Quantum Gravity",
+      "authors": [
+        "Sougato Bose",
+        "Anupam Mazumdar",
+        "Gavin W. Morley",
+        "Hendrik Ulbricht",
+        "Marko Toroš",
+        "Mauro Paternostro",
+        "Andrew Geraci",
+        "Peter Barker",
+        "M. S. Kim",
+        "Gerard Milburn"
+      ],
+      "n_authors": 10,
+      "published": "2017-07-19T12:40:40Z",
+      "updated": "2017-07-19T12:40:40Z",
+      "url": "https://arxiv.org/abs/1707.06050v1",
+      "bibkey": "BMV17"
+    },
+    "MV17": {
+      "id": "1707.06036v1",
+      "title": "An entanglement-based test of quantum gravity using two massive particles",
+      "authors": [
+        "Chiara Marletto",
+        "Vlatko Vedral"
+      ],
+      "n_authors": 2,
+      "published": "2017-07-19T12:03:51Z",
+      "updated": "2017-07-19T12:03:51Z",
+      "url": "https://arxiv.org/abs/1707.06036v1",
+      "bibkey": "MV17"
+    },
+    "Mat22": {
+      "id": "2112.09369v3",
+      "title": "Path-entangling evolution and quantum gravitational interaction",
+      "authors": [
+        "Akira Matsumura"
+      ],
+      "n_authors": 1,
+      "published": "2021-12-17T07:57:35Z",
+      "updated": "2022-04-01T09:56:38Z",
+      "url": "https://arxiv.org/abs/2112.09369v3",
+      "bibkey": "Mat22"
+    },
+    "SMY22": {
+      "id": "2203.09011v1",
+      "title": "Effects of photon field on entanglement generation in charged particles",
+      "authors": [
+        "Yuuki Sugiyama",
+        "Akira Matsumura",
+        "Kazuhiro Yamamoto"
+      ],
+      "n_authors": 3,
+      "published": "2022-03-17T01:14:56Z",
+      "updated": "2022-03-17T01:14:56Z",
+      "url": "https://arxiv.org/abs/2203.09011v1",
+      "bibkey": "SMY22"
+    },
+    "Sch23": {
+      "id": "2307.07536v2",
+      "title": "Relaxation of experimental parameters in a Quantum-Gravity Induced Entanglement of Masses Protocol using electromagnetic screening",
+      "authors": [
+        "Martine Schut",
+        "Alexey Grinin",
+        "Andrew Dana",
+        "Sougato Bose",
+        "Andrew Geraci",
+        "Anupam Mazumdar"
+      ],
+      "n_authors": 6,
+      "published": "2023-07-14T12:08:57Z",
+      "updated": "2023-11-21T11:37:15Z",
+      "url": "https://arxiv.org/abs/2307.07536v2",
+      "bibkey": "Sch23"
+    },
+    "Bul26": {
+      "id": "2604.22593v1",
+      "title": "Stability Thresholds for Gravitationally Induced Entanglement in Shielded Setups",
+      "authors": [
+        "Jan Bulling",
+        "Marit O. E. Steiner",
+        "Julen S. Pedernales",
+        "Martin B. Plenio"
+      ],
+      "n_authors": 4,
+      "published": "2026-04-24T14:21:00Z",
+      "updated": "2026-04-24T14:21:00Z",
+      "url": "https://arxiv.org/abs/2604.22593v1",
+      "bibkey": "Bul26"
+    },
+    "Heb25": {
+      "id": "2511.11879v3",
+      "title": "Classical timing noise in gravity-mediated entanglement tests: LOCC structure, metrological bounds, and visibility thresholds",
+      "authors": [
+        "Yaghmorassene Hebib"
+      ],
+      "n_authors": 1,
+      "published": "2025-11-14T21:15:26Z",
+      "updated": "2025-11-24T22:45:43Z",
+      "url": "https://arxiv.org/abs/2511.11879v3",
+      "bibkey": "Heb25"
+    },
+    "ZB26": {
+      "id": "2610.38840v2",
+      "title": "Gravitationally Mediated Entanglement in Interferometers with Repeated Splitting",
+      "authors": [
+        "Riccardo Zampieri",
+        "Sougato Bose"
+      ],
+      "n_authors": 2,
+      "published": "2026-10-28T20:27:58Z",
+      "updated": "2026-12-07T15:22:58Z",
+      "url": "https://arxiv.org/abs/2610.38840v2",
+      "bibkey": "ZB26"
+    },
+    "WPP26": {
+      "id": "2611.05044v1",
+      "title": "Recoverability of Gravitational Entanglement under Decoherence",
+      "authors": [
+        "Yi-Xuan Wang",
+        "Julen S. Pedernales",
+        "Martin B. Plenio"
+      ],
+      "n_authors": 3,
+      "published": "2026-11-03T15:14:14Z",
+      "updated": "2026-11-03T15:14:14Z",
+      "url": "https://arxiv.org/abs/2611.05044v1",
+      "bibkey": "WPP26"
+    },
+    "FV26": {
+      "id": "2611.12229v3",
+      "title": "Non-classical gravitational phase signatures under strong decoherence",
+      "authors": [
+        "Tianfeng Feng",
+        "Vlatko Vedral"
+      ],
+      "n_authors": 2,
+      "published": "2026-11-09T11:23:10Z",
+      "updated": "2026-12-17T12:15:08Z",
+      "url": "https://arxiv.org/abs/2611.12229v3",
+      "bibkey": "FV26"
+    },
+    "TWW16": {
+      "id": "1406.2946v4",
+      "title": "Strong converse rates for quantum communication",
+      "authors": [
+        "Marco Tomamichel",
+        "Mark M. Wilde",
+        "Andreas Winter"
+      ],
+      "n_authors": 3,
+      "published": "2014-06-11T16:02:40Z",
+      "updated": "2016-10-04T22:03:33Z",
+      "url": "https://arxiv.org/abs/1406.2946v4",
+      "bibkey": "TWW16"
+    },
+    "WY16": {
+      "id": "1505.00907v5",
+      "title": "Potential capacities of quantum channels",
+      "authors": [
+        "Andreas Winter",
+        "Dong Yang"
+      ],
+      "n_authors": 2,
+      "published": "2015-05-05T07:55:56Z",
+      "updated": "2016-01-18T11:45:43Z",
+      "url": "https://arxiv.org/abs/1505.00907v5",
+      "bibkey": "WY16"
+    },
+    "CMOT02": {
+      "id": "hep-th/0111181v2",
+      "title": "Exact Solution of the Harmonic Oscillator in Arbitrary Dimensions with Minimal Length Uncertainty Relations",
+      "authors": [
+        "Lay Nam Chang",
+        "Djordje Minic",
+        "Naotoshi Okamura",
+        "Tatsu Takeuchi"
+      ],
+      "n_authors": 4,
+      "published": "2001-11-21T00:44:37Z",
+      "updated": "2002-03-15T23:20:52Z",
+      "url": "https://arxiv.org/abs/hep-th/0111181v2",
+      "bibkey": "CMOT02"
+    },
+    "Li25": {
+      "id": "2508.10389v1",
+      "title": "Probing minimal observable length with dark modes in an optomechanical detector",
+      "authors": [
+        "Wenlin Li",
+        "Xingli Li",
+        "Najmeh Eshaqi-Sani",
+        "Wen-zhao Zhang",
+        "Jiong Cheng"
+      ],
+      "n_authors": 5,
+      "published": "2025-08-14T06:44:31Z",
+      "updated": "2025-08-14T06:44:31Z",
+      "url": "https://arxiv.org/abs/2508.10389v1",
+      "bibkey": "Li25"
+    },
+    "TN25": {
+      "id": "2411.02287v2",
+      "title": "The Diósi-Penrose model of classical gravity predicts gravitationally induced entanglement",
+      "authors": [
+        "David Trillo",
+        "Miguel Navascués"
+      ],
+      "n_authors": 2,
+      "published": "2024-11-04T17:14:11Z",
+      "updated": "2025-06-12T18:10:13Z",
+      "url": "https://arxiv.org/abs/2411.02287v2",
+      "bibkey": "TN25"
+    },
+    "GS21": {
+      "id": "2111.13490v1",
+      "title": "Underground test of gravity-related wave function collapse",
+      "authors": [
+        "S. Donadi",
+        "K. Piscicchia",
+        "C. Curceanu",
+        "L. Diósi",
+        "M. Laubenstein",
+        "A. Bassi"
+      ],
+      "n_authors": 6,
+      "published": "2021-11-26T13:41:22Z",
+      "updated": "2021-11-26T13:41:22Z",
+      "url": "https://arxiv.org/abs/2111.13490v1",
+      "bibkey": "GS21"
+    },
+    "Rev26": {
+      "id": "2610.35608v1",
+      "title": "Did the Gran Sasso Experiment Rule Out the Diósi-Penrose Theory? Musing on the 2021 Result and the Present Experimental Status",
+      "authors": [
+        "Catalina Curceanu",
+        "Nicola Bortolotti",
+        "Lajos Diósi",
+        "Simone Manti",
+        "Kristian Piscicchia"
+      ],
+      "n_authors": 5,
+      "published": "2026-10-26T15:30:28Z",
+      "updated": "2026-10-26T15:30:28Z",
+      "url": "https://arxiv.org/abs/2610.35608v1",
+      "bibkey": "Rev26"
+    },
+    "Xe26": {
+      "id": "2506.05507v2",
+      "title": "Challenging Spontaneous Quantum Collapse with XENONnT",
+      "authors": [
+        "E. Aprile",
+        "J. Aalbers",
+        "K. Abe",
+        "S. Ahmed Maouloud",
+        "L. Althueser",
+        "B. Andrieu",
+        "E. Angelino",
+        "D. Antón Martin",
+        "S. R. Armbruster",
+        "F. Arneodo",
+        "L. Baudis",
+        "M. Bazyk",
+        "L. Bellagamba",
+        "R. Biondi",
+        "A. Bismark",
+        "K. Boese",
+        "A. Brown",
+        "G. Bruno",
+        "R. Budnik",
+        "C. Cai",
+        "C. Capelli",
+        "J. M. R. Cardoso",
+        "A. P. Cimental Chávez",
+        "A. P. Colijn",
+        "J. Conrad",
+        "J. J. Cuenca-García",
+        "C. Curceanu",
+        "V. D'Andrea",
+        "L. C. Daniel Garcia",
+        "M. P. Decowski",
+        "A. Deisting",
+        "C. Di Donato",
+        "P. Di Gangi",
+        "S. Diglio",
+        "K. Eitel",
+        "S. el Morabit",
+        "A. Elykov",
+        "A. D. Ferella",
+        "C. Ferrari",
+        "H. Fischer",
+        "T. Flehmke",
+        "M. Flierman",
+        "W. Fulgione",
+        "C. Fuselli",
+        "P. Gaemers",
+        "R. Gaior",
+        "F. Gao",
+        "S. Ghosh",
+        "R. Giacomobono",
+        "F. Girard",
+        "R. Glade-Beucke",
+        "L. Grandi",
+        "J. Grigat",
+        "H. Guan",
+        "M. Guida",
+        "P. Gyorgy",
+        "R. Hammann",
+        "A. Higuera",
+        "C. Hils",
+        "L. Hoetzsch",
+        "N. F. Hood",
+        "M. Iacovacci",
+        "Y. Itow",
+        "J. Jakob",
+        "F. Joerg",
+        "Y. Kaminaga",
+        "M. Kara",
+        "P. Kavrigin",
+        "S. Kazama",
+        "P. Kharbanda",
+        "M. Kobayashi",
+        "D. Koke",
+        "A. Kopec",
+        "H. Landsman",
+        "R. F. Lang",
+        "L. Levinson",
+        "I. Li",
+        "S. Li",
+        "S. Liang",
+        "Z. Liang",
+        "Y. -T. Lin",
+        "S. Lindemann",
+        "K. Liu",
+        "M. Liu",
+        "J. Loizeau",
+        "F. Lombardi",
+        "J. Long",
+        "J. A. M. Lopes",
+        "G. M. Lucchetti",
+        "T. Luce",
+        "Y. Ma",
+        "C. Macolino",
+        "J. Mahlstedt",
+        "A. Mancuso",
+        "L. Manenti",
+        "S. Manti",
+        "F. Marignetti",
+        "T. Marrodán Undagoitia",
+        "K. Martens",
+        "J. Masbou",
+        "S. Mastroianni",
+        "A. Melchiorre",
+        "J. Merz",
+        "M. Messina",
+        "A. Michael",
+        "K. Miuchi",
+        "A. Molinario",
+        "S. Moriyama",
+        "K. Morå",
+        "Y. Mosbacher",
+        "M. Murra",
+        "J. Müller",
+        "K. Ni",
+        "U. Oberlack",
+        "B. Paetsch",
+        "Y. Pan",
+        "Q. Pellegrini",
+        "R. Peres",
+        "C. Peters",
+        "J. Pienaar",
+        "M. Pierre",
+        "K. Piscicchia",
+        "G. Plante",
+        "T. R. Pollmann",
+        "L. Principe",
+        "J. Qi",
+        "J. Qin",
+        "D. Ramírez García",
+        "M. Rajado",
+        "A. Ravindran",
+        "A. Razeto",
+        "L. Redard-Jacot",
+        "R. Singh",
+        "L. Sanchez",
+        "J. M. F. dos Santos",
+        "I. Sarnoff",
+        "G. Sartorelli",
+        "J. Schreiner",
+        "P. Schulte",
+        "H. Schulze Eißing",
+        "M. Schumann",
+        "L. Scotto Lavina",
+        "M. Selvi",
+        "F. Semeria",
+        "P. Shagin",
+        "S. Shi",
+        "J. Shi",
+        "M. Silva",
+        "H. Simgen",
+        "A. Stevens",
+        "C. Szyszka",
+        "A. Takeda",
+        "Y. Takeuchi",
+        "P. -L. Tan",
+        "D. Thers",
+        "G. Trinchero",
+        "C. D. Tunnell",
+        "F. Tönnies",
+        "K. Valerius",
+        "S. Vecchi",
+        "S. Vetter",
+        "F. I. Villazon Solar",
+        "G. Volta",
+        "C. Weinheimer",
+        "M. Weiss",
+        "D. Wenz",
+        "C. Wittweg",
+        "V. H. S. Wu",
+        "Y. Xing",
+        "D. Xu",
+        "Z. Xu",
+        "M. Yamashita",
+        "L. Yang",
+        "J. Ye",
+        "L. Yuan",
+        "G. Zavattini",
+        "M. Zhong"
+      ],
+      "n_authors": 177,
+      "published": "2025-06-05T18:47:46Z",
+      "updated": "2026-03-24T11:02:27Z",
+      "url": "https://arxiv.org/abs/2506.05507v2",
+      "bibkey": "Xe26"
+    },
+    "LP17": {
+      "id": "1606.03637v3",
+      "title": "LISA pathfinder appreciably constrains collapse models",
+      "authors": [
+        "Bassam Helou",
+        "Bram Slagmolen",
+        "David E. McClelland",
+        "Yanbei Chen"
+      ],
+      "n_authors": 4,
+      "published": "2016-06-11T22:40:00Z",
+      "updated": "2017-01-24T23:46:36Z",
+      "url": "https://arxiv.org/abs/1606.03637v3",
+      "bibkey": "LP17"
+    },
+    "Si19": {
+      "id": "1906.02731v1",
+      "title": "Spatial Noise Correlations in a Si/SiGe Two-Qubit Device from Bell State Coherences",
+      "authors": [
+        "Jelmer M. Boter",
+        "Xiao Xue",
+        "Tobias S. Krähenmann",
+        "Thomas F. Watson",
+        "Vickram N. Premakumar",
+        "Daniel R. Ward",
+        "Donald E. Savage",
+        "Max G. Lagally",
+        "Mark Friesen",
+        "Susan N. Coppersmith",
+        "Mark A. Eriksson",
+        "Robert Joynt",
+        "Lieven M. K. Vandersypen"
+      ],
+      "n_authors": 13,
+      "published": "2019-06-06T17:51:25Z",
+      "updated": "2019-06-06T17:51:25Z",
+      "url": "https://arxiv.org/abs/1906.02731v1",
+      "bibkey": "Si19"
+    },
+    "Jain16": {
+      "id": "1603.03420v2",
+      "title": "Direct Measurement of Photon Recoil from a Levitated Nanoparticle",
+      "authors": [
+        "Vijay Jain",
+        "Jan Gieseler",
+        "Clemens Moritz",
+        "Christoph Dellago",
+        "Romain Quidant",
+        "Lukas Novotny"
+      ],
+      "n_authors": 6,
+      "published": "2016-03-10T20:58:39Z",
+      "updated": "2016-03-24T15:48:24Z",
+      "url": "https://arxiv.org/abs/1603.03420v2",
+      "bibkey": "Jain16"
+    },
+    "Rb20": {
+      "id": "2005.11624v2",
+      "title": "Atom-interferometric test of the equivalence principle at the $10^{-12}$ level",
+      "authors": [
+        "Peter Asenbaum",
+        "Chris Overstreet",
+        "Minjeong Kim",
+        "Joseph Curti",
+        "Mark A. Kasevich"
+      ],
+      "n_authors": 5,
+      "published": "2020-05-23T23:58:05Z",
+      "updated": "2020-08-12T23:59:30Z",
+      "url": "https://arxiv.org/abs/2005.11624v2",
+      "bibkey": "Rb20"
+    },
+    "SC13": {
+      "id": "1306.4002v1",
+      "title": "Deterministic entanglement of superconducting qubits by parity measurement and feedback",
+      "authors": [
+        "D. Ristè",
+        "M. Dukalski",
+        "C. A. Watson",
+        "G. de Lange",
+        "M. J. Tiggelman",
+        "Ya. M. Blanter",
+        "K. W. Lehnert",
+        "R. N. Schouten",
+        "L. DiCarlo"
+      ],
+      "n_authors": 9,
+      "published": "2013-06-17T20:06:44Z",
+      "updated": "2013-06-17T20:06:44Z",
+      "url": "https://arxiv.org/abs/1306.4002v1",
+      "bibkey": "SC13"
+    },
+    "Ca16": {
+      "id": "1512.04600v2",
+      "title": "High-fidelity quantum logic gates using trapped-ion hyperfine qubits",
+      "authors": [
+        "C. J. Ballance",
+        "T. P. Harty",
+        "N. M. Linke",
+        "M. A. Sepiol",
+        "D. M. Lucas"
+      ],
+      "n_authors": 5,
+      "published": "2015-12-14T23:31:45Z",
+      "updated": "2016-06-24T14:59:03Z",
+      "url": "https://arxiv.org/abs/1512.04600v2",
+      "bibkey": "Ca16"
+    },
+    "Spe26": {
+      "bibkey": "Spe26",
+      "id": "hexagon:2611.00327v4",
+      "url": "https://hexagonmath.org/pdf/2611.00327v4",
+      "pages": 25,
+      "p0_excerpt": "Entanglement from the Diósi–Penrose Model:\nAn Exact Criterion, and Why It Stays Small at Any Distance\nMarc Sperzel ∗\nIndependent Researcher\nDecember 9, 2026\nAbstract\nTrillo and Navascués showed that the Diósi–Penrose model, in the Tilloy–Diósi form with the\nsame smearing lengthσin force and noise, entangles two masses in superposition when they\nare closer than about2.2σ, and asked whether gravitationally induced entanglement can be\nobserved beyond that distance. We answer for two rigid bodies whose branches are position\neigenstates on finite sets, without kinetic term, for noise strengthC. One"
+    }
+  },
+  "primary_pdfs": {
+    "GS21": {
+      "url": "https://arxiv.org/pdf/2111.13490v1.pdf",
+      "file": "GS_2111.13490v1.pdf",
+      "bytes": 1235457
+    },
+    "LP17": {
+      "url": "https://arxiv.org/pdf/1606.03637v3.pdf",
+      "file": "LP_1606.03637v3.pdf",
+      "bytes": 330425
+    },
+    "Si19": {
+      "url": "https://arxiv.org/pdf/1906.02731v1.pdf",
+      "file": "Si_1906.02731v1.pdf",
+      "bytes": 2228147
+    },
+    "Jain16": {
+      "url": "https://arxiv.org/pdf/1603.03420v2.pdf",
+      "file": "Jain_1603.03420v2.pdf",
+      "bytes": 2583058
+    },
+    "Rb20": {
+      "url": "https://arxiv.org/pdf/2005.11624v2.pdf",
+      "file": "Rb_2005.11624v2.pdf",
+      "bytes": 2250309
+    },
+    "Xe26": {
+      "url": "https://arxiv.org/pdf/2506.05507v2.pdf",
+      "file": "Xe_2506.05507v2.pdf",
+      "bytes": 1118719
+    },
+    "SC13": {
+      "url": "https://arxiv.org/pdf/1306.4002v1.pdf",
+      "file": "SC_1306.4002v1.pdf",
+      "bytes": 1134030
+    },
+    "Ca16": {
+      "url": "https://arxiv.org/pdf/1512.04600v2.pdf",
+      "file": "Ca_1512.04600v2.pdf",
+      "bytes": 1751099
+    },
+    "Spe26": {
+      "url": "https://hexagonmath.org/pdf/2611.00327v4",
+      "file": "Sperzel_2611.00327v4.pdf",
+      "bytes": 612185
+    }
+  }
+}

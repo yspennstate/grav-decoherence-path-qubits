@@ -1,0 +1,140 @@
+{
+  "provenance": "Verbatim primary-source experimental values verified directly from downloaded arXiv PDFs on 2026-12-25 by agy-627e7c44 (downloaded PDFs kept strictly off the public repo).",
+  "experiments": {
+    "GS": {
+      "citation": "S. Donadi, K. Piscicchia, C. Curceanu, L. Diosi, M. Laubenstein, and A. Bassi, Underground test of gravity-related wave function collapse, Nature Physics 17 (2021) 74-78, arXiv:2111.13490v1",
+      "arxiv_id": "2111.13490v1",
+      "measured_counts_zc": 576,
+      "background_counts_zb": 506,
+      "diosi_coeff_a_m3": 1.756e-29,
+      "electron_plus_nuclear_note_p33": "(1.756 + 5.712) x 10^-29 m^3 (proton/nuclear rate coefficient a = 1.756e-29 m^3, p. 37)",
+      "reported_R0_lower_bound_m": 0.54e-10,
+      "pages_verified": [13, 15, 16, 33, 34, 37, 38, 40]
+    },
+    "LP": {
+      "citation": "B. Helou, B. Slagmolen, D. E. McClelland, and Y. Chen, LISA pathfinder appreciably constrains collapse models, Phys. Rev. D 95 (2017) 084054, arXiv:1606.03637v3",
+      "arxiv_id": "1606.03637v3",
+      "accel_noise_floor_fm_s2_rtHz": 5.2,
+      "accel_noise_floor_err": 0.1,
+      "test_mass_kg": 1.928,
+      "density_kg_m3": 19881.0,
+      "lattice_constant_A": 4.0,
+      "reported_R0_lower_bound_fm": 40.1,
+      "reported_R0_err_fm": 0.5,
+      "pages_verified": [1, 2, 3, 4]
+    },
+    "Xe": {
+      "citation": "E. Aprile et al. (XENON Collaboration), C. Curceanu, S. Manti, and K. Piscicchia, Challenging Spontaneous Quantum Collapse with XENONnT, arXiv:2506.05507v2",
+      "arxiv_id": "2506.05507v2",
+      "exposure_ty": 1.16,
+      "fiducial_mass_t": 4.37,
+      "fiducial_mass_err_t": 0.14,
+      "dp_best_fit_R0_m": 9.1e-10,
+      "dp_significance_sigma": 0.2,
+      "dp_lower_90cl_m": 4.9e-10,
+      "dp_lower_95cl_m": 4.5e-10,
+      "convention_note_p8": "Follows Diosi convention (differs from Penrose convention by 8*pi in rate, p. 8)",
+      "pages_verified": [2, 3, 4, 5, 8]
+    },
+    "Si": {
+      "citation": "J. M. Boter et al. (13 authors), Spatial Noise Correlations in a Si/SiGe Two-Qubit Device from Bell State Coherences, Phys. Rev. Applied 13 (2020) 024009, arXiv:1906.02731v1",
+      "arxiv_id": "1906.02731v1",
+      "single_qubit_T2star_us": [0.97, 0.59],
+      "single_qubit_T2star_err_us": [0.02, 0.02],
+      "bell_ramsey_T2star_Psi_ns": 513,
+      "bell_ramsey_T2star_Psi_err_ns": 8,
+      "bell_ramsey_T2star_Phi_ns": 387,
+      "bell_ramsey_T2star_Phi_err_ns": 6,
+      "single_qubit_T2echo_us": [6.8, 2.8],
+      "single_qubit_T2echo_err_us": [0.3, 0.2],
+      "bell_echo_T2_Psi_us": 2.03,
+      "bell_echo_T2_Psi_err_us": 0.09,
+      "bell_echo_T2_Phi_us": 1.98,
+      "bell_echo_T2_Phi_err_us": 0.09,
+      "pages_verified": [3, 4, 7]
+    },
+    "Jain": {
+      "citation": "V. Jain, J. Gieseler, C. Moritz, C. Dellago, R. Quidant, and L. Novotny, Direct measurement of photon recoil from a levitated nanoparticle, Phys. Rev. Lett. 116 (2016) 243601, arXiv:1603.03420v2",
+      "arxiv_id": "1603.03420v2",
+      "wavelength_nm": 1064.0,
+      "psd_benchmark": {
+        "radius_nm": 49.8,
+        "focal_power_mW": 70.0,
+        "Omega0_over_2pi_kHz": 150.030,
+        "gamma_fb_over_2pi_Hz": 269.9,
+        "Syy_pm2_Hz": 14.53,
+        "n_mean": 63,
+        "Tcm_uK": 450.5,
+        "Tcm_err_uK": 33.1
+      },
+      "fig4_reheating_rows": [
+        {"panel": "4a", "R_nm": 52.7, "P0_mW": null, "Omega0_2pi_kHz": 148.8, "Gamma_meas_kHz": 20.9, "Gamma_err_kHz": 0.2, "Gamma_theory_kHz": 15.5},
+        {"panel": "4a", "R_nm": 71.6, "P0_mW": null, "Omega0_2pi_kHz": 151.2, "Gamma_meas_kHz": 29.4, "Gamma_err_kHz": 0.3, "Gamma_theory_kHz": 38.2},
+        {"panel": "4b", "R_nm": 68.0, "P0_mW": 30.5, "Omega0_2pi_kHz": 100.5, "Gamma_meas_kHz": 19.4, "Gamma_err_kHz": 0.1, "Gamma_theory_kHz": 21.5},
+        {"panel": "4b", "R_nm": 68.0, "P0_mW": 80.0, "Omega0_2pi_kHz": 158.8, "Gamma_meas_kHz": 38.0, "Gamma_err_kHz": 0.3, "Gamma_theory_kHz": 35.8}
+      ],
+      "pages_verified": [3, 4]
+    },
+    "Rb": {
+      "citation": "P. Asenbaum, C. Overstreet, M. Kim, J. Curti, and M. A. Kasevich, Atom-interferometric test of the equivalence principle at the 10^-12 level, Phys. Rev. Lett. 125 (2020) 191101, arXiv:2005.11624v2",
+      "arxiv_id": "2005.11624v2",
+      "eotvos_eta_1e12": 1.6,
+      "eotvos_stat_1e12": 1.8,
+      "eotvos_sys_1e12": 3.4,
+      "interrogation_2T_ms": 1910.0,
+      "max_sep_85Rb_cm": 6.9,
+      "max_sep_87Rb_cm": 6.7,
+      "residual_phase_8hk_mrad": 8.0,
+      "contrast_pct": 70.0,
+      "table1_budget_1e12g": [
+        {"term": "Total kinematic", "shift": 1.5, "unc": 2.0},
+        {"term": "Delta z", "shift": 0.0, "unc": 1.0},
+        {"term": "Delta vz", "shift": 1.5, "unc": 0.7},
+        {"term": "Delta x", "shift": 0.0, "unc": 0.04},
+        {"term": "Delta vx", "shift": 0.0, "unc": 0.04},
+        {"term": "Delta y", "shift": 0.0, "unc": 0.2},
+        {"term": "Delta vy", "shift": 0.0, "unc": 0.2},
+        {"term": "Width", "shift": 0.0, "unc": 1.6},
+        {"term": "AC-Stark shift", "shift": 0.0, "unc": 2.7},
+        {"term": "Magnetic gradient", "shift": -5.9, "unc": 0.5},
+        {"term": "Pulse timing", "shift": 0.0, "unc": 0.04},
+        {"term": "Blackbody radiation", "shift": 0.0, "unc": 0.01},
+        {"term": "Total systematic", "shift": -4.4, "unc": 3.4},
+        {"term": "Statistical", "shift": 0.0, "unc": 1.8}
+      ],
+      "pages_verified": [1, 2, 4]
+    },
+    "SC": {
+      "citation": "D. Riste, M. Dukalski, C. A. Watson, G. de Lange, M. J. Tiggelman, Ya. M. Blanter, K. W. Lehnert, R. N. Schouten, and L. DiCarlo, Deterministic entanglement of superconducting qubits by parity measurement and feedback, Nature 502 (2013) 350-354, arXiv:1306.4002v1",
+      "arxiv_id": "1306.4002v1",
+      "deterministic_bell_fidelity": 0.66,
+      "deterministic_concurrence": 0.34,
+      "probabilistic_C_MP_minus1": 0.45,
+      "probabilistic_C_MP_plus1": 0.17,
+      "postselected_C_MP_minus1": 0.77,
+      "pages_verified": [1, 3, 4]
+    },
+    "Ca": {
+      "citation": "C. J. Ballance, T. P. Harty, N. M. Linke, M. A. Sepiol, and D. M. Lucas, High-fidelity quantum logic gates using trapped-ion hyperfine qubits, Phys. Rev. Lett. 117 (2016) 060504, arXiv:1512.04600v2",
+      "arxiv_id": "1512.04600v2",
+      "gate_time_us": 100.0,
+      "detuning_THz": -3.0,
+      "raw_bell_infidelity_SPAM_corr": 2.5e-3,
+      "raw_bell_infidelity_err": 0.7e-3,
+      "spin_echo_error": 1.4e-3,
+      "spin_echo_err": 0.1e-3,
+      "inferred_gate_error": 1.1e-3,
+      "inferred_gate_err": 0.7e-3,
+      "table1_model_1e3": {
+        "Raman_Rayleigh_scattering": 0.4,
+        "motional_heating_dephasing": 0.2,
+        "spin_dephasing": 0.2,
+        "intensity_drift_lt": 0.06,
+        "motional_temp_lt": 0.04,
+        "off_resonant_lt": 0.01,
+        "total": 0.9
+      },
+      "pages_verified": [1, 3, 4]
+    }
+  }
+}
