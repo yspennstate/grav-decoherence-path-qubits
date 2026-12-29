@@ -1,5 +1,7 @@
 # Finite-Phase Discrimination, Nonperturbative Gap Bounds, and Sharp Diósi–Penrose Entanglement Thresholds for Massive Path Qubits
 
+[Paper PDF](tex/main.pdf)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25642913.svg)](https://doi.org/10.5281/zenodo.25642913) — [Zenodo Record 25642913](https://zenodo.org/record/25642913)
 
 **Author:** Yitzchak Shmalo (Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem; work done while in research partnership with Axia / BRAG Research Partnership)
